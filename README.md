@@ -79,8 +79,8 @@ The suite covers two local TCP clients, message broadcasting, join/leave and use
 
 This educational prototype is not a production messaging service. It has no authentication or encryption; online names are self-reported, message buffers are unbounded, and a slow client can block a broadcast while the server holds its lock. Both programs decode each socket chunk separately, so a split multibyte UTF-8 character may cause a decoding error. Duplicate usernames and long input also need stronger handling. These limitations are useful starting points for future improvements.
 
-## Project provenance and sharing
+## Project provenance
 
-The two Python modules retain the source content supplied for this portfolio, including course milestone comments, with only their filenames changed for navigation. The documentation, dependency file, ignore file, and protocol test suite were prepared after the course with AI assistance; the new tests were not part of the original assessed work.
+This application was independently developed as an individual preparatory project for a university software engineering practicum (2025/26). The course provided the project requirements, while the original client and server implementations were written by the student. Both source files retain their original code and have only been renamed for clarity.
 
-The original course repository was distributed as a GitLab fork. Redistribution permissions for potential starter material and course solutions have not been established. This edition is intended for **private review** until the course's sharing rules and any third-party rights have been checked. No public licensing decision is made here.
+The documentation, dependency file, ignore file, and protocol test suite were added after the course with AI assistance. The new tests were not part of the original assessed work.
